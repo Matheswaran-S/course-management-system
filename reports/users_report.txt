@@ -1,0 +1,16 @@
+========== USER REPORT ==========
+
+Total Users: 8
+
+Student{User{userId=2, name='John Doe', email='john@student.com', role='STUDENT'}, walletBalance=500.0, enrolledCourses=0}
+Student{User{userId=4, name='Alice Johnson', email='alice@student.com', role='STUDENT'}, walletBalance=150.0, enrolledCourses=0}
+Student{User{userId=3, name='Jane Smith', email='jane@student.com', role='STUDENT'}, walletBalance=300.0, enrolledCourses=0}
+Student{User{userId=6, name='madhav', email='madhav@student.com', role='STUDENT'}, walletBalance=60.0, enrolledCourses=0}
+Student{User{userId=7, name='nithin@student.com', email='nithin@student.com', role='STUDENT'}, walletBalance=30.0, enrolledCourses=1}
+Admin{User{userId=1, name='Admin User', email='admin@cms.com', role='ADMIN'}, adminLevel='SUPER_ADMIN'}
+Student{User{userId=5, name='Mathes', email='mathes@student.com', role='STUDENT'}, walletBalance=1.0, enrolledCourses=4}
+Student{User{userId=8, name='subhash', email='sub@student.com', role='STUDENT'}, walletBalance=45.0, enrolledCourses=0}
+
+========== SUMMARY ==========
+Admins: 1
+Students: 7

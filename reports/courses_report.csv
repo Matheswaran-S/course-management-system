@@ -1,0 +1,8 @@
+CourseID,CourseName,Instructor,Price,IsFree,Category,EnrolledStudents
+1,Java Programming Masterclass,Dr. Robert Smith,49.99,FALSE,Programming,0
+2,Python for Data Science,Prof. Emily Davis,39.99,FALSE,Data Science,0
+3,MERN stack development,Mike Johnson,29,FALSE,Web Development,1
+4,Introduction to Git & GitHub,Sarah Williams,0,TRUE,Programming,1
+5,DSA in Java,Prof. Kumar,0,TRUE,Programming,1
+6,python,Prof.Iqbal,0,TRUE,programming,2
+7,dsa using cpp,mathes,0,TRUE,coding,0
